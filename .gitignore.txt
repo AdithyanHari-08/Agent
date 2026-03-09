@@ -1,0 +1,20 @@
+# Create .gitignore to avoid pushing unwanted files
+cat > .gitignore << EOF
+# Data files (too large for GitHub)
+data/
+*.csv
+*.pkl
+
+# API keys — never push these
+.env
+secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual env
+venv/
+.env/
+EOF
