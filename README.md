@@ -1,3 +1,4 @@
+HEAD
 # 🔍 Research Assistant — LLM-Powered Tool
 
 > An AI-powered research assistant built with Google Gemini that combines PDF summarization, sentiment analysis, and a context-aware research chatbot — all in one Streamlit app.
@@ -151,3 +152,7 @@ api_key = os.getenv("GEMINI_API_KEY", "")
 
 **Your Name**
 [GitHub](https://github.com/yourusername) · [LinkedIn](https://linkedin.com/in/yourprofile) · [Kaggle](https://kaggle.com/yourusername)
+
+# Agent
+An AI-powered research assistant built with Google Gemini
+ cc1b0282a86d97ecd3849731770b1b163b81b263
